@@ -6,10 +6,8 @@ To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 ## Uzycie 
 
-``
+```
 javadoc [packages|source-files] [options][@files]
-
 javadoc MojaKlasa.java
-
 javadoc *.java
-``
+```
